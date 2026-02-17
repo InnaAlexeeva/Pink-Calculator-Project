@@ -1,0 +1,12 @@
+# Maven
+backend/target/
+
+# Node
+node_modules/
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store

@@ -1,0 +1,8 @@
+{
+  "name": "calculator-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for calculator project",
+  "scripts": {
+    "start": "live-server frontend"
+  }
+}
